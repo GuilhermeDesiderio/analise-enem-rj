@@ -53,7 +53,3 @@ A métrica `MEDIA_GERAL_CALCULADA` não é uma média oficial da base. Ela foi c
 ## Limitações
 
 Os dados são agregados por escola-ano, não por aluno. A associação entre participação e desempenho não permite concluir causalidade. Variáveis com ausência parcial foram analisadas sem imputar notas ausentes como zero. Rankings municipais usam mínimo de 50 registros escola-ano para reduzir distorções por poucos registros.
-
-## Autor
-
-Guilherme Desiderio
