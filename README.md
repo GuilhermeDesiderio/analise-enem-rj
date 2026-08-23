@@ -14,9 +14,21 @@ Como fatores relacionados ao contexto escolar - rede de ensino, município, loca
 
 ## Dashboard
 
+
+
 ![Preview do dashboard](outputs/dashboard_preview.png)
 
-O dashboard foi desenvolvido em Power BI e está em `dashboard/analise_enem.pbix`. A imagem acima é um preview estático gerado pelo notebook para facilitar a leitura inicial no GitHub. O arquivo interativo deve ser aberto no Power BI Desktop.
+O relatório interativo foi desenvolvido no Power BI para permitir a exploração detalhada do desempenho escolar no ENEM para o estado do Rio de Janeiro (2009–2015). 
+O arquivo `.pbix` está disponível no repositório na pasta `dashboard/analise_enem.pbix`.
+
+O dashboard está organizado em 3 páginas principais:
+
+* **1. Visão Geral:** Apresenta indicadores globais (Média Geral, total de Escolas, Municípios e Participação Média), além do acompanhamento temporal da evolução das notas e da comparação direta entre redes pública e privada.
+* **2. Redes e Disciplinas:** Compara o desempenho detalhado por dependência administrativa (Federal, Estadual, Municipal e Privada) e pelas áreas do conhecimento do ENEM.
+* **3. Participação e Território:** Investiga a relação entre a taxa de participação e o desempenho escolar, trazendo o ranking dos municípios do estado do RJ e o recorte por localização (Urbana vs. Rural).
+
+---
+
 
 ## Tecnologias
 
